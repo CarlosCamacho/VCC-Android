@@ -5,6 +5,8 @@ VCC 2.1.10.0 throughout. "Venue" says where a result was seen: nothing here
 has been checked on a real CoCo 3, and Android results name the device.
 
 ## [Unreleased]
+
+## [1.3.1] — 2026-12-08
 ### Added
 - **emesDOS09 smart cartridge** (cartridge type 12): the 16 KiB ROM in two 8 KiB pages
   (page = `$FF40` bit 7) and the controller mailbox at `$FF40`-`$FF4F`, with an SD card image
