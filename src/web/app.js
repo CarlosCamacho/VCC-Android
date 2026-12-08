@@ -892,8 +892,14 @@ function buildJoystick() {
     if (len > 1) { dx /= len; dy /= len; }
     knob.style.left = (r.width / 2 - 32 + dx * (r.width / 2 - 32)) + 'px';
     knob.style.top = (r.height / 2 - 32 + dy * (r.height / 2 - 32)) + 'px';
-    joy.x = Math.round(31.5 + dx * 31.5);
-    joy.y = Math.round(31.5 + dy * 31.5);
+    // The knob travels in a circle but a CoCo stick covers a square. Stretch
+    // the circle out to the square so the diagonals (and the corners) reach
+    // the full 0..63 range instead of stopping at about 71% of it.
+    let jx = dx, jy = dy;
+    const m = Math.max(Math.abs(dx), Math.abs(dy));
+    if (m > 0) { const s = Math.min(1, Math.hypot(dx, dy)) / m; jx = dx * s; jy = dy * s; }
+    joy.x = Math.round(31.5 + jx * 31.5);
+    joy.y = Math.round(31.5 + jy * 31.5);
     sendJoy();
   };
   stick.addEventListener('pointerdown', (e) => { active = e.pointerId; stick.setPointerCapture(e.pointerId); startAudio(); move(e); });

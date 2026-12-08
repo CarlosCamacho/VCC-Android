@@ -16,6 +16,13 @@ has been checked on a real CoCo 3, and Android results name the device.
   test finds). With a plain ROM pak in its place every check fails.
 - Changes in `src/port` break save states made by earlier builds, as every core change does.
 
+### Fixed
+- **On-screen stick could not reach the corners.** The knob was clamped to a circle and mapped
+  straight to 0-63, so a 45 degree push read about 53 and 9 instead of 63 and 0, and a game that
+  moves a pointer with the stick (Acropolis) stopped short of the screen corners. The circle is now
+  stretched out to the square in `buildJoystick()`. Seen in the VCCA app on a phone with a BASIC
+  `JOYSTK` test; the fix is checked by calculation only, not yet on a device.
+
 ### Learned
 - **A CoCo 3 does not leave a cartridge's `$C000`-`$DFFF` alone at boot.** With `coco3.rom` and the
   emesDOS09 ROM in the slot, RAM was writable at `$D000` after boot and the cartridge had been read
