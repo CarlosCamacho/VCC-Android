@@ -87,10 +87,29 @@
   }
   .menuhead { position: sticky; top: -12px; z-index: 1; display: flex; align-items: center; gap: 8px; background: var(--panel); margin: -12px -14px 6px; padding: 12px 14px 10px; border-bottom: 1px solid #000; }
   .menuhead b { flex: 1; font-size: 17px; }
-  h2.grp { font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin: 16px 4px 2px; }
-  details.sec { border-bottom: 1px solid #2c2f35; }
+  h2.grp { font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin: 14px 4px 2px; padding-top: 14px; border-top: 1px solid #2c2f35; }
+  .menuhead + h2.grp { border-top: 0; padding-top: 0; margin-top: 10px; }
   details.sec > summary { list-style: none; cursor: pointer; padding: 13px 4px; font-weight: 600; display: flex; align-items: center; }
   details.sec > summary::-webkit-details-marker { display: none; }
+  details.sec > summary::before { content: ""; flex: none; width: 18px; height: 18px; margin-right: 10px; background: #b9bec6; -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
+  details.sec[data-ico="play"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M7%204l13%208-13%208z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="save"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M4%203h13l3%203v15H4V3zm3%200v5h8V3H7zm2.5%209a2.5%202.5%200%20100%205%202.5%202.5%200%20000-5z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="camera"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M9%204L7.5%206H4a2%202%200%2000-2%202v10a2%202%200%20002%202h16a2%202%200%20002-2V8a2%202%200%2000-2-2h-3.5L15%204H9zm3%204.5a4.5%204.5%200%20110%209%204.5%204.5%200%20010-9z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="text"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M5%203h14v18H5V3zm3%204v2h8V7H8zm0%204v2h8v-2H8zm0%204v2h5v-2H8z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="chip"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M6%206h12v12H6V6zm3%203v6h6V9H9zM9%202h2v3H9zm4%200h2v3h-2zM9%2019h2v3H9zm4%200h2v3h-2zM2%209h3v2H2zm0%204h3v2H2zm17-4h3v2h-3zm0%204h3v2h-3z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="monitor"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M2%204h20v13H2V4zm7%2015h6v2H9z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="keyboard"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M2%206h20v12H2V6zm2%202v2h2V8H4zm4%200v2h2V8H8zm4%200v2h2V8h-2zm4%200v2h2V8h-2zM4%2012v2h2v-2H4zm4%200v2h8v-2H8zm10%200v2h2v-2h-2z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="pad"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M7%207h10a5%205%200%20015%205v2a3%203%200%2001-5.2%202L15%2014H9l-1.8%202A3%203%200%20012%2014v-2a5%205%200%20015-5z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="printer"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M6%203h12v5H6V3zM4%209h16a2%202%200%20012%202v6h-4v-3H6v3H2v-6a2%202%200%20012-2zm4%207h8v5H8v-5z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="tape"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M2%205h20v14H2V5zm4%204a2%202%200%20100%204%202%202%200%20000-4zm12%200a2%202%200%20100%204%202%202%200%20000-4zM8%2016h8v-1H8v1z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="cart"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M5%202h14v14h-3v-2H8v2H5V2zm3%2016h8v4H8v-4z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="hdd"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M3%205h18v14H3V5zm2%209v3h14v-3H5zm12%201v1h1v-1h-1z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="rom"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M6%202h9l5%205v15H6V2zm8%201.5V8h4.5L14%203.5z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="info"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M12%202a10%2010%200%20100%2020%2010%2010%200%20000-20zm-1%205h2v2h-2V7zm0%204h2v6h-2v-6z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="flag"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M5%202h2v20H5V2zm3%201h12l-3%204%203%204H8V3z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="folder"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M2%205h7l2%202h11v13H2V5z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="term"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M2%204h20v16H2V4zm3%204v2l2%201.5L5%2013v2l4-3.5L5%208zm6%206v2h6v-2h-6z'/%3E%3C/svg%3E"); }
+  details.sec[data-ico="warn"] > summary { --ico: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill-rule='evenodd'%20d='M12%202l11%2020H1L12%202zm-1%207v6h2V9h-2zm0%208v2h2v-2h-2z'/%3E%3C/svg%3E"); }
   details.sec > summary::after { content: "›"; margin-left: auto; color: var(--muted); font-size: 22px; line-height: 1; transition: transform .15s; }
   details.sec[open] > summary::after { transform: rotate(90deg); }
   details.sec[open] > summary { color: var(--accent); }
@@ -234,7 +253,7 @@
     <div class="menuhead"><b>Menu</b><button id="btnMenuHelp">? Help</button><button id="btnClose" class="primary">Close</button></div>
 
     <h2 class="grp">File</h2>
-    <details class="sec" data-sec="load" open><summary>Load and run</summary>
+    <details class="sec" data-sec="load" data-ico="play" open><summary>Load and run</summary>
       <div class="row">
         <button id="btnLoad">Load…</button>
         <button id="btnRun">Run…</button>
@@ -246,7 +265,7 @@
         <button id="btnPause">Pause</button>
       </div>
     </details>
-    <details class="sec" data-sec="state"><summary>Save states</summary>
+    <details class="sec" data-sec="state" data-ico="save"><summary>Save states</summary>
       <p class="note">A save state is the whole running machine, frozen. Load it to go back to that exact moment.</p>
       <div class="row">
         <button id="btnSnap">Save state</button>
@@ -257,7 +276,7 @@
         <button id="btnSnapLoad">Load state from file…</button>
       </div>
     </details>
-    <details class="sec" data-sec="capture"><summary>Screenshots and video</summary>
+    <details class="sec" data-sec="capture" data-ico="camera"><summary>Screenshots and video</summary>
       <p class="note">Pictures of the screen, saved to your device. The same buttons are at the top: 📷 and ⏺.</p>
       <div class="row">
         <button id="btnShotMenu">📷 Take screenshot</button>
@@ -265,14 +284,14 @@
       </div>
     </details>
     <h2 class="grp">Edit</h2>
-    <details class="sec" data-sec="text"><summary>Copy and paste text</summary>
+    <details class="sec" data-sec="text" data-ico="text"><summary>Copy and paste text</summary>
       <div class="row">
         <button id="btnPaste">Type text into CoCo…</button>
         <button id="btnCopy">Copy screen text</button>
       </div>
     </details>
     <h2 class="grp">Configuration</h2>
-    <details class="sec" data-sec="machine"><summary>CPU and memory</summary>
+    <details class="sec" data-sec="machine" data-ico="chip"><summary>CPU and memory</summary>
       <div class="row"><label for="selCpu">CPU</label>
         <select id="selCpu"><option value="0">Motorola 6809</option><option value="1">Hitachi 6309</option></select></div>
       <div class="row"><label for="selRam">Memory</label>
@@ -285,7 +304,7 @@
       <div class="row"><label for="selOc">Double-speed overclock</label>
         <select id="selOc"><option value="0">Off (1.79 MHz)</option><option value="4">3.58 MHz</option><option value="8">7.16 MHz</option></select></div>
     </details>
-    <details class="sec" data-sec="display"><summary>Display</summary>
+    <details class="sec" data-sec="display" data-ico="monitor"><summary>Display</summary>
       <div class="row"><label for="selMon">Monitor</label>
         <select id="selMon"><option value="1">RGB</option><option value="0">Composite</option></select></div>
       <div class="row"><label for="selScan">Scan lines</label>
@@ -293,13 +312,13 @@
       <div class="row"><label for="selPicture">Picture</label>
         <select id="selPicture"><option value="full">Full (with border)</option><option value="title">Title (thin border)</option><option value="zoomed">Zoomed (no border)</option></select></div>
     </details>
-    <details class="sec" data-sec="keyboard"><summary>Keyboard</summary>
+    <details class="sec" data-sec="keyboard" data-ico="keyboard"><summary>Keyboard</summary>
       <div class="row"><label for="selSticky">Sticky SHIFT/CTRL/ALT</label>
         <select id="selSticky"><option value="1">On (tap, then key)</option><option value="0">Off (hold)</option></select></div>
       <p class="note">A physical keyboard maps the PC way: Esc is BREAK, Home is CLEAR.</p>
       <p class="note" id="keyTest">Key test: press a key on a physical keyboard while this is open to see what VCCA receives.</p>
     </details>
-    <details class="sec" data-sec="joystick"><summary>Joystick</summary>
+    <details class="sec" data-sec="joystick" data-ico="pad"><summary>Joystick</summary>
       <div class="ports">
         <fieldset><legend>Left joystick</legend>
           <label>Input<select id="selJoyLeftSrc"></select></label>
@@ -316,7 +335,7 @@
       <div class="row"><label for="selJoySide">Landscape layout</label>
         <select id="selJoySide"><option value="left">Stick left, buttons right</option><option value="right">Buttons left, stick right</option></select></div>
     </details>
-    <details class="sec" data-sec="printer"><summary>BitBanger (printer)</summary>
+    <details class="sec" data-sec="printer" data-ico="printer"><summary>BitBanger (printer)</summary>
       <p class="note">Captures what the CoCo sends to a serial printer, such as <b>LLIST</b> or <b>PRINT#-2</b>.</p>
       <div class="drive"><b>🖶</b><span class="name" id="prnStatus">No capture</span></div>
       <div class="row">
@@ -327,7 +346,7 @@
       </div>
       <label class="note"><input type="checkbox" id="chkPrnLF"> Add LF to CR</label>
     </details>
-    <details class="sec" data-sec="tape"><summary>Tape</summary>
+    <details class="sec" data-sec="tape" data-ico="tape"><summary>Tape</summary>
       <div class="deck">
         <div class="deckwin">
           <span class="reel"></span>
@@ -350,7 +369,7 @@
         <select id="selTapeFast"><option value="1">Fast</option><option value="0">Real time</option></select></div>
     </details>
     <h2 class="grp">Cartridge</h2>
-    <details class="sec" data-sec="carts"><summary>Multi-Pak</summary>
+    <details class="sec" data-sec="carts" data-ico="cart"><summary>Multi-Pak</summary>
       <div class="row"><label for="selMpi">Multi-Pak interface</label>
         <select id="selMpi"><option value="1">Connected</option><option value="0">Not connected (slot 1 only)</option></select></div>
       <div class="row"><label for="selSwitch">Multi-Pak switch</label>
@@ -358,18 +377,18 @@
       <div id="slots"></div>
       <p class="note">Changes take effect on the next hard reset.</p>
     </details>
-    <details class="sec" data-sec="floppy"><summary>Floppy drives</summary>
+    <details class="sec" data-sec="floppy" data-ico="save"><summary>Floppy drives</summary>
       <div id="drives"></div>
       <div class="row"><button id="btnBlank">New blank disk…</button>
         <label class="note"><input type="checkbox" id="chkTurbo"> Fast disk</label></div>
     </details>
-    <details class="sec" data-sec="hdd"><summary>Hard drives (IDE)</summary>
+    <details class="sec" data-sec="hdd" data-ico="hdd"><summary>Hard drives (IDE)</summary>
       <p class="note">Needs HDB-DOS and an IDE interface: see Help → Hard drives.</p>
       <div id="hdds"></div>
       <div class="row"><label for="selHddSize">New drive size</label>
         <select id="selHddSize"><option value="16">16 floppies (5 MB)</option><option value="64" selected>64 floppies (21 MB)</option><option value="128">128 floppies (41 MB)</option><option value="255">255 floppies (82 MB)</option></select></div>
     </details>
-    <details class="sec" data-sec="roms"><summary>System ROMs</summary>
+    <details class="sec" data-sec="roms" data-ico="rom"><summary>System ROMs</summary>
       <p class="note">Only coco3.rom is required. See Help → ROMs.</p>
       <div class="row"><span class="rom" id="romCoco3">coco3.rom: missing</span><button id="btnRom">Load…</button></div>
       <div class="romfor">Required. The CoCo 3's BASIC.</div>
@@ -389,7 +408,7 @@
       <div class="romfor">Optional: the CoCo PSG's menu. Its sound chip works without it.</div>
     </details>
     <h2 class="grp">Help</h2>
-    <details class="sec" data-sec="about"><summary>About</summary>
+    <details class="sec" data-sec="about" data-ico="info"><summary>About</summary>
       <p class="note"><b>VCCA</b>: <a href="https://github.com/VCCE/VCC">VCC</a> for Android, a Tandy Color Computer 3 emulator.<br>
         Android port by <b>CoCoScene</b>.</p>
       <p class="note"><b><a href="https://github.com/VCCE/VCC">VCC (Virtual Color Computer)</a></b>, copyright 2015 by Joseph Forgione. “Another classic computer canceled before it's time!”<br>
@@ -408,7 +427,7 @@
   <div class="box help">
     <div class="menuhead"><b>Help</b><a class="bugLink btnlink" href="https://github.com/CarlosCamacho/vcca/issues/new/choose">🐞 Report a bug</a><button id="helpClose" class="primary">Close</button></div>
 
-    <details class="sec" open><summary>Getting started</summary>
+    <details class="sec" data-ico="flag" open><summary>Getting started</summary>
       <p>VCCA emulates a Tandy Color Computer 3. It needs the CoCo 3's own ROM, which can't be included with the app.</p>
       <ol>
         <li>Copy <b>coco3.rom</b> (and <b>disk11.rom</b> for floppies) to your device.</li>
@@ -418,7 +437,7 @@
       <p>Everything you load (ROMs, disks, tapes, settings) stays on this device until you uninstall VCCA or clear its storage.</p>
     </details>
 
-    <details class="sec"><summary>Loading programs</summary>
+    <details class="sec" data-ico="folder"><summary>Loading programs</summary>
       <p><b>Load…</b> and <b>Run…</b> work like XRoar's. Pick a file:</p>
       <ul>
         <li><b>.bin</b>: goes straight into memory. Load: type <b>EXEC</b> to start it. Run: starts it.</li>
@@ -428,7 +447,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Save states, screenshots and video</summary>
+    <details class="sec" data-ico="camera"><summary>Save states, screenshots and video</summary>
       <p>Three different things:</p>
       <ul>
         <li><b>Save state</b> (Commands tab or ☰ → File → Save states) freezes the whole running machine: memory, CPU, cartridges. <b>Load state</b> puts you back at that exact moment, mid-game if you like. Disks and tapes are not part of it, so loading a state never undoes what you saved to disk. A state only loads in the same VCCA version that saved it.</li>
@@ -437,7 +456,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Keyboard</summary>
+    <details class="sec" data-ico="keyboard"><summary>Keyboard</summary>
       <ul>
         <li>The on-screen keyboard is laid out like a CoCo 3's, as in XRoar.</li>
         <li><b>SHIFT</b>, <b>CTRL</b> and <b>ALT</b> are sticky by default: tap one, then the key. Change it in ☰ → Configuration → Keyboard.</li>
@@ -447,7 +466,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Joystick</summary>
+    <details class="sec" data-ico="pad"><summary>Joystick</summary>
       <ul>
         <li>☰ → Configuration → Joystick sets each port, as in VCC: its <b>input</b> (on-screen stick or game controller, touch on screen, keyboard, or none) and its <b>emulation type</b> (Standard, Tandy Hi-Res Interface or CoCo Max). By default the on-screen stick is the right joystick.</li>
         <li>In landscape the stick, screen and fire buttons sit side by side. ☰ → Configuration → Joystick → <b>Joystick layout</b> swaps the sides.</li>
@@ -458,14 +477,14 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Commands tab</summary>
+    <details class="sec" data-ico="term"><summary>Commands tab</summary>
       <ul>
         <li>The blue buttons type common BASIC commands. Ones that end in a quote or space wait for you to finish typing.</li>
         <li><b>Slots 10–16</b> are yours: tap an empty slot to set it, hold a slot for a second to change it. Use <b>|</b> for ENTER, for example <b>LOADM"GAME":EXEC|</b>.</li>
       </ul>
     </details>
 
-    <details class="sec"><summary>Floppy disks</summary>
+    <details class="sec" data-ico="save"><summary>Floppy disks</summary>
       <ul>
         <li>Needs <b>disk11.rom</b> and the FD-502 controller, which is in Multi-Pak slot 4 by default.</li>
         <li>☰ → Cartridge → Floppy drives: Insert a .dsk, or make a New blank disk (it is formatted for you).</li>
@@ -474,7 +493,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Cassette tapes</summary>
+    <details class="sec" data-ico="tape"><summary>Cassette tapes</summary>
       <ul>
         <li>The deck has <b>PLAY</b>, <b>REC</b>, <b>STOP</b>, <b>REW</b> (back to the start) and <b>FWD</b> (to the next program on the tape).</li>
         <li><b>Loading:</b> Insert a .cas or .wav, press PLAY, type <b>CLOAD</b> (BASIC) or <b>CLOADM</b> (machine code). Run… does all of that for you.</li>
@@ -483,7 +502,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Hard drives (IDE)</summary>
+    <details class="sec" data-ico="hdd"><summary>Hard drives (IDE)</summary>
       <p>A hard drive holds many floppies' worth of programs, numbered 0, 1, 2…, so you can switch between them without inserting anything.</p>
       <ol>
         <li>☰ → Cartridge → System ROMs: load an <b>HDB-DOS</b> ROM built for the IDE interface (LBA). Set <b>Disk controller ROM</b> to HDB-DOS.</li>
@@ -495,7 +514,7 @@
       <p>To fill virtual floppies, use <b>Add .dsk files…</b> on the drive, or SAVE to them from BASIC.</p>
     </details>
 
-    <details class="sec"><summary>Printer (BitBanger)</summary>
+    <details class="sec" data-ico="printer"><summary>Printer (BitBanger)</summary>
       <ul>
         <li>☰ → Configuration → BitBanger: <b>Start capture</b>, then print from the CoCo, for example <b>LLIST</b> or <b>PRINT#-2,"HELLO"</b>.</li>
         <li><b>Show printout</b> displays it; <b>Save printout…</b> saves it as a text file.</li>
@@ -503,7 +522,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Cartridges and sound</summary>
+    <details class="sec" data-ico="cart"><summary>Cartridges and sound</summary>
       <ul>
         <li>The Multi-Pak has four slots. The <b>switch</b> chooses which slot's ROM the CoCo starts from; games choose a sound cartridge's slot themselves.</li>
         <li>A game's “GMC slot 2” means Multi-Pak slot 2 here.</li>
@@ -514,7 +533,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>Display</summary>
+    <details class="sec" data-ico="monitor"><summary>Display</summary>
       <ul>
         <li><b>Picture</b>: Full shows the whole border, Title a thin one, Zoomed none.</li>
         <li><b>Scan lines</b> darken the gaps between the CoCo's lines, drawn at your screen's own resolution so they stay even.</li>
@@ -522,7 +541,7 @@
       </ul>
     </details>
 
-    <details class="sec"><summary>ROMs</summary>
+    <details class="sec" data-ico="rom"><summary>ROMs</summary>
       <ul>
         <li><b>coco3.rom</b> (required): the CoCo 3's BASIC. A 32,770-byte copy with a 2-byte header is fine.</li>
         <li><b>disk11.rom</b>: Disk Extended Color BASIC, for floppies.</li>
@@ -533,7 +552,7 @@
       <p>If you use VCC on Windows, these are in its folder. They are copyrighted, so VCCA can't include them.</p>
     </details>
 
-    <details class="sec"><summary>Troubleshooting</summary>
+    <details class="sec" data-ico="warn"><summary>Troubleshooting</summary>
       <p>Still stuck? <a class="bugLink" href="https://github.com/CarlosCamacho/vcca/issues/new/choose">Report a bug</a>: it opens a form on GitHub with your VCCA version and device already filled in.</p>
       <ul>
         <li><b>Black screen, nothing happens:</b> load coco3.rom.</li>
