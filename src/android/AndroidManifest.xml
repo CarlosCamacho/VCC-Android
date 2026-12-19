@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.vcce.vcc"
-    android:versionCode="15">
+    android:versionCode="16">
     <!-- versionName is set from VERSION by tools/build-android.sh -->
 
     <uses-permission android:name="android.permission.VIBRATE" />

@@ -6,6 +6,13 @@ has been checked on a real CoCo 3, and Android results name the device.
 
 ## [Unreleased]
 
+## [1.3.2] — 2026-12-19
+### Changed
+- Menu: light grey solid icons before every accordion label (settings and Help); lines only between
+  the groups (File, Edit, Configuration, Cartridge, Help), not between labels; Soft reset, Hard reset
+  and Pause moved out of File into a row at the top. Front end only (`src/web/index.html`), no core
+  change, so save states from 1.3.1 still load. Venue: Chromium screenshot of the menu; not run on a device.
+
 ## [1.3.1] — 2026-12-08
 ### Added
 - **emesDOS09 smart cartridge** (cartridge type 12): the 16 KiB ROM in two 8 KiB pages
